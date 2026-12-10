@@ -1,6 +1,6 @@
 cask "orb" do
-  version "0.2.0,20261205.0007"
-  sha256 "9255b4e486e089da809c7ff777542b89b2021c7ebe744188c138310ee838f399"
+  version "0.2.1,20261209.2306"
+  sha256 "d0bbe5347e6aa923d8fecff029b405d40fdf079fd5d62eeb552e5fcc57f0a0b0"
 
   url "https://services.orb.surf/updates/mac/stable/files/#{version.csv.second}/Orb-#{version.csv.second}-arm64.zip"
   name "Orb"
